@@ -4,4 +4,10 @@
     <MustPlaceForSoil>Must be placed on stony soil terrain.</MustPlaceForSoil>
     <MustPlaceForRichSoil>Must be placed on soil or lichen-covered soil terrain.</MustPlaceForRichSoil>
     <MustPlaceForLichenCoveredSoil>Must be placed on fungal gravel terrain.</MustPlaceForLichenCoveredSoil>
+    <RimTerra_Requires>Research {0} before starting Terraforming.</RimTerra_Requires>
+    <RimTerra_Unrestricted>You can start researching Terraforming without a prerequisite.</RimTerra_Unrestricted>
+    <RimTerra_Help>This setting applies to all colonies. An unmet prerequisite pauses Terraforming without losing progress.</RimTerra_Help>
+    <RimTerra_None>No prerequisite</RimTerra_None>
+    <RimTerra_Default>{0} (default)</RimTerra_Default>
+    <RimTerra_NoResults>No research projects match your search.</RimTerra_NoResults>
 </LanguageData>

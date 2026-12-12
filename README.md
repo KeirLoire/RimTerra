@@ -15,5 +15,15 @@ Transform various terrains into usable soil for expanding your colony's farmland
 - Upgrade soil and lichen-covered soil into rich soil using neutroamine.
 - Transform fungal gravel into lichen-covered soil using a mixture of wood and hay.
 
-## Prerequisites
+## Terraforming research
+
+Open **Options → Mod options → RimTerra** and choose the project your colony must finish before researching Terraforming. **Deep drilling** is the default. Search by project name, mod name, or `defName`. Projects that depend on Terraforming are excluded to prevent circular requirements.
+
+Choose **No prerequisite** to start researching Terraforming immediately. Terraforming still costs 2,000 base research points. Stony soil still requires Stonecutting, and rich soil still requires Drug production.
+
+Closing the settings window applies the choice to all colonies. If a colony is already researching Terraforming and lacks the new prerequisite, research pauses. You can select Terraforming again after completing the prerequisite without losing progress. Completed research stays complete.
+
+If a selected project becomes unavailable, RimTerra falls back to Deep drilling until the project is available again or you select another option.
+
+## Building
 Requires Visual Studio with .NET Framework 4.8.0 SDK and .NET 10 SDK to compile the assemblies.
