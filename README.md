@@ -8,7 +8,9 @@
 
 ## About
 
-Use the Terraforming menu to improve farmland, landscape a colony, or dig a pond.
+Transform barren terrain into fertile farmland, dig ponds, and shape the landscape as your colony grows.
+
+## Terraforming routes
 
 - Turn stone, sand, and packed dirt into stony soil using limestone blocks and hay.
 - Turn stony soil into regular soil with hay and wood.
@@ -19,8 +21,6 @@ Use the Terraforming menu to improve farmland, landscape a colony, or dig a pond
 With Odyssey enabled on RimWorld 1.6 or 1.7, you can also turn dry lake beds, volcanic rock, and smooth volcanic rock into stony soil. On maps with lava flows, replacing ordinary volcanic rock with stony soil can change where lava spreads.
 
 RimTerra leaves ancient megastructure terrain and riverbanks unchanged. Riverbanks already have 140% fertility.
-
-## Terraforming routes
 
 ![RimTerra terrain conversions, fertility, material costs per tile, and moisture pump routes](https://github.com/KeirLoire/RimTerra/blob/master/Docs/Terraforming.png)
 

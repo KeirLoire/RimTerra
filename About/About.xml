@@ -5,22 +5,19 @@
     <author>KeirLoire</author>
     <url>https://github.com/KeirLoire/RimTerra</url>
     <modIconPath IgnoreIfNoMatchingField="True">About/RimTerra_Logo</modIconPath>
-    <modVersion>2.0.6</modVersion>
+    <modVersion>2.0.7</modVersion>
     <supportedVersions>
         <li>1.5</li>
         <li>1.6</li>
         <li>1.7</li>
     </supportedVersions>
-    <description>Use the Terraforming menu to improve farmland, landscape a colony, or dig a pond. Terraforming requires Tree sowing by default. You can change this in the mod settings.
+    <description>Transform barren terrain into fertile farmland, dig ponds, and shape the landscape as your colony grows.
 
 - Turn stone, sand, and packed dirt into stony soil using limestone blocks and hay.
-- Transform stony soil into fertile soil terrain using hay and wood.
+- Turn stony soil into regular soil with hay and wood.
 - Upgrade soil and lichen-covered soil into rich soil using neutroamine.
-- Transform fungal gravel into lichen-covered soil using a mixture of wood and hay.
-- Dig shallow ponds directly on supported land, including fungal gravel and existing mud. Each tile takes 1,600 work and requires no materials.
-- With Odyssey, turn stony soil, regular soil, or rich soil into grassland or glowforest soil for 32 wood and 32 hay per tile. Both have 100% fertility.
-- With Odyssey, turn dry lake beds and both types of volcanic rock into stony soil and upgrade glowforest and grassland soil to rich soil.
-    </description>
+- Turn fungal gravel into lichen-covered soil with wood and hay.
+- Dig shallow ponds directly on supported land with no material cost.</description>
     <incompatibleWith>
         <li>GT.Sam.TilledSoil</li>
         <li>rayjay.AddTerraforming</li>
