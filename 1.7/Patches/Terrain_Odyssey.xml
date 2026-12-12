@@ -7,7 +7,7 @@
             <xpath>Defs/TerrainDef[defName="ShallowFloodwater"]</xpath>
             <value>
                 <designationCategory Inherit="False" />
-                <description Inherit="False" />
+                <description Inherit="False">Shallow water that covers the ground until the flood recedes.</description>
                 <constructEffect Inherit="False" />
                 <placeWorkers Inherit="False" />
                 <researchPrerequisites Inherit="False" />
