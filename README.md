@@ -15,6 +15,8 @@ Transform various terrains into usable soil for expanding your colony's farmland
 - Upgrade soil and lichen-covered soil into rich soil using neutroamine.
 - Transform fungal gravel into lichen-covered soil using a mixture of wood and hay.
 
+With Odyssey enabled on RimWorld 1.6 or 1.7, you can also turn dry lake beds into stony soil and upgrade glowforest and grassland soil to rich soil. Riverbanks already have 140% fertility and stay unchanged. You can terraform eligible flooded tiles once the water recedes.
+
 ## Terraforming research
 
 Open **Options → Mod options → RimTerra** and choose the project your colony must finish before researching Terraforming. **Deep drilling** is the default. Search by project name, mod name, or `defName`. Projects that depend on Terraforming are excluded to prevent circular requirements.

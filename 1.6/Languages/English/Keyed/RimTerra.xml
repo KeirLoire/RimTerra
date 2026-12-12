@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
-    <MustPlaceForStonySoil>Must be placed on stone, sand, or packed dirt terrain.</MustPlaceForStonySoil>
+    <MustPlaceForStonySoil>Must be placed on stone, sand, packed dirt, or a dry lake bed.</MustPlaceForStonySoil>
     <MustPlaceForSoil>Must be placed on stony soil terrain.</MustPlaceForSoil>
-    <MustPlaceForRichSoil>Must be placed on soil or lichen-covered soil terrain.</MustPlaceForRichSoil>
+    <MustPlaceForRichSoil>Must be placed on regular soil, lichen-covered soil, glowforest soil, or grassland soil.</MustPlaceForRichSoil>
     <MustPlaceForLichenCoveredSoil>Must be placed on fungal gravel terrain.</MustPlaceForLichenCoveredSoil>
     <RimTerra_Requires>Research {0} before starting Terraforming.</RimTerra_Requires>
     <RimTerra_Unrestricted>You can start researching Terraforming without a prerequisite.</RimTerra_Unrestricted>
