@@ -2,10 +2,11 @@
 
   <PropertyGroup>
     <TargetFramework>net480</TargetFramework>
+    <DefineConstants>$(DefineConstants);SUPPORTS_ODYSSEY</DefineConstants>
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="..\..\..\Shared\Source\*.cs" Link="%(Filename)%(Extension)" />
+    <Compile Include="..\..\..\Shared\Source\**\*.cs" Link="%(RecursiveDir)%(Filename)%(Extension)" />
     <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4518" />
   </ItemGroup>
   

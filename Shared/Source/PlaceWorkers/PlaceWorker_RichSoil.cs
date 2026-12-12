@@ -9,8 +9,10 @@ namespace RimTerra.PlaceWorkers
         {
             "Soil",
             "MossyTerrain",
+#if SUPPORTS_ODYSSEY
             "GlowforestSoil",
-            "GrasslandSoil"
+            "GrasslandSoil",
+#endif
         };
 
         internal static bool AcceptsTerrain(TerrainDef terrain)
