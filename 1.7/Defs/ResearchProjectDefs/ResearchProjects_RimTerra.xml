@@ -3,11 +3,11 @@
     <ResearchProjectDef>
         <defName>Terraforming</defName>
         <label>terraforming</label>
-        <description>Transform various terrains into usable soil for expanding your colony's farmland and development.</description>
+        <description>Improve farmland, reshape the soil, and dig shallow ponds.</description>
         <baseCost>2000</baseCost>
         <techLevel>Industrial</techLevel>
         <prerequisites>
-            <li>DeepDrilling</li>
+            <li>TreeSowing</li>
         </prerequisites>
         <researchViewX>14.00</researchViewX>
         <researchViewY>5.00</researchViewY>
