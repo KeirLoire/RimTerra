@@ -18,7 +18,7 @@ namespace RimTerra.PlaceWorkers
             var isStone = terrain.categoryType == TerrainDef.TerrainCategoryType.Stone;
             var allowed = isStone || AllowedTerrainNames.Contains(terrain.defName);
 
-            if (!allowed || IsTerrainBlocked(map, loc))
+            if (!allowed || terrain.defName == "AncientMegastructure" || IsTerrainBlocked(map, loc))
                 return "MustPlaceForStonySoil".Translate();
 
             return true;

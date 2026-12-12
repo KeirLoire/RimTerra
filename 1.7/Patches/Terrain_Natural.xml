@@ -4,7 +4,7 @@
     <Operation Class="PatchOperationAdd">
         <xpath>Defs/TerrainDef[defName="Gravel"]</xpath>
         <value>
-            <description>Use limestone blocks and hay to turn stone, sand, packed dirt, or a dry lake bed into stony soil.</description>
+            <description>Use limestone blocks and hay to turn stone, sand, or packed dirt into stony soil. With Odyssey, you can also reclaim dry lake beds, volcanic rock, and smooth volcanic rock.</description>
             <constructEffect>ConstructDirt</constructEffect>
             <designationCategory>DesignationCategory_Terraforming</designationCategory>
             <costList>
