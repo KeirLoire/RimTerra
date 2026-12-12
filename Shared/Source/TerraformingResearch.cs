@@ -6,7 +6,7 @@ namespace RimTerra
 {
     internal sealed class TerraformingResearch
     {
-        public const string DefaultPrerequisite = "DeepDrilling";
+        public const string DefaultPrerequisite = "TreeSowing";
         private const string ProjectName = "Terraforming";
         private string _managedPrerequisite = DefaultPrerequisite;
 

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <!-- Temporary floodwater inherits WaterShallow. It must never become a build option. -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/TerrainDef[@ParentName="WaterShallow" and defName="ShallowFloodwater"]</xpath>
+        <match Class="PatchOperationAdd">
+            <xpath>Defs/TerrainDef[defName="ShallowFloodwater"]</xpath>
+            <value>
+                <designationCategory Inherit="False" />
+                <description Inherit="False" />
+                <constructEffect Inherit="False" />
+                <placeWorkers Inherit="False" />
+                <researchPrerequisites Inherit="False" />
+                <statBases Inherit="False" />
+            </value>
+        </match>
+    </Operation>
+
+    <!-- Both Odyssey terrains are labeled "soil" by default. Distinguish them in the build menu. -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/TerrainDef[defName="GrasslandSoil"]</xpath>
+        <match Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+                    <xpath>Defs/TerrainDef[defName="GrasslandSoil"]/label</xpath>
+                    <value>
+                        <label>grassland soil</label>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/TerrainDef[defName="GrasslandSoil"]</xpath>
+                    <value>
+                        <description>Shake grass seeds from hay into loose soil, then spread wood chips to hold moisture as the grass takes root. Grassland soil has 100% fertility, down from 140% if you replace rich soil.</description>
+                    </value>
+                </li>
+            </operations>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/TerrainDef[defName="GlowforestSoil"]</xpath>
+        <match Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+                    <xpath>Defs/TerrainDef[defName="GlowforestSoil"]/label</xpath>
+                    <value>
+                        <label>glowforest soil</label>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/TerrainDef[defName="GlowforestSoil"]</xpath>
+                    <value>
+                        <description>Work damp hay and shredded wood into the topsoil to recreate the soft layer of decaying leaves on a glowforest floor. Glowforest soil has 100% fertility, down from 140% if you replace rich soil.</description>
+                    </value>
+                </li>
+            </operations>
+        </match>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/TerrainDef[defName="GrasslandSoil" or defName="GlowforestSoil"]</xpath>
+        <match Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/TerrainDef[defName="GrasslandSoil" or defName="GlowforestSoil"]</xpath>
+                    <value>
+                        <constructEffect>ConstructDirt</constructEffect>
+                        <designationCategory>DesignationCategory_Terraforming</designationCategory>
+                        <costList>
+                            <Hay>32</Hay>
+                            <WoodLog>32</WoodLog>
+                        </costList>
+                        <researchPrerequisites>
+                            <li>Terraforming</li>
+                        </researchPrerequisites>
+                        <placeWorkers>
+                            <li>RimTerra.PlaceWorkers.PlaceWorker_BiomeSoil</li>
+                        </placeWorkers>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/TerrainDef[defName="GrasslandSoil" or defName="GlowforestSoil"]/statBases</xpath>
+                    <value>
+                        <WorkToBuild>1600</WorkToBuild>
+                        <MarketValue>0</MarketValue>
+                    </value>
+                </li>
+            </operations>
+        </match>
+    </Operation>
+</Patch>

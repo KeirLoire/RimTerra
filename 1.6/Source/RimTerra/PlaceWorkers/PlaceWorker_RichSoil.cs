@@ -13,11 +13,14 @@ namespace RimTerra.PlaceWorkers
             "GrasslandSoil"
         };
 
+        internal static bool AcceptsTerrain(TerrainDef terrain)
+        {
+            return AllowedTerrainNames.Contains(terrain.defName);
+        }
+
         public override AcceptanceReport AllowsPlacing(BuildableDef checkingDef, IntVec3 loc, Rot4 rot, Map map, Thing thingToIgnore = null, Thing thing = null)
         {
-            var terrain = map.terrainGrid.TerrainAt(loc);
-
-            if (!AllowedTerrainNames.Contains(terrain.defName) || IsTerrainBlocked(map, loc))
+            if (!AcceptsTerrain(map.terrainGrid.TerrainAt(loc)) || IsTerrainBlocked(map, loc))
                 return "MustPlaceForRichSoil".Translate();
 
             return true;

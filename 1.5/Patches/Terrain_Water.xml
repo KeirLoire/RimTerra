@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <!-- Dig directly into eligible land. Keep vanilla shallow water and its drainage behavior. -->
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/TerrainDef[defName="WaterShallow"]</xpath>
+        <value>
+            <description>Dig a shallow basin and let it fill with fresh water. Choose soil, stone, sand, packed dirt, fungal gravel, or existing mud. No materials required.</description>
+            <placeWorkers>
+                <li>RimTerra.PlaceWorkers.PlaceWorker_ShallowWater</li>
+            </placeWorkers>
+            <constructEffect>ConstructDirt</constructEffect>
+            <designationCategory>DesignationCategory_Terraforming</designationCategory>
+            <researchPrerequisites>
+                <li>Terraforming</li>
+            </researchPrerequisites>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/TerrainDef[defName="WaterShallow"]/statBases</xpath>
+        <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/TerrainDef[defName="WaterShallow"]</xpath>
+            <value>
+                <statBases />
+            </value>
+        </nomatch>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/TerrainDef[defName="WaterShallow"]/statBases</xpath>
+        <value>
+            <WorkToBuild>1600</WorkToBuild>
+            <MarketValue>0</MarketValue>
+        </value>
+    </Operation>
+</Patch>

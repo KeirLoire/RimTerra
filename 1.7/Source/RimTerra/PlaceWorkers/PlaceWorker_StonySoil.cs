@@ -12,13 +12,15 @@ namespace RimTerra.PlaceWorkers
             "DryLakeBed"
         };
 
+        internal static bool AcceptsTerrain(TerrainDef terrain)
+        {
+            var isStone = terrain.categoryType == TerrainDef.TerrainCategoryType.Stone;
+            return terrain.defName != "AncientMegastructure" && (isStone || AllowedTerrainNames.Contains(terrain.defName));
+        }
+
         public override AcceptanceReport AllowsPlacing(BuildableDef checkingDef, IntVec3 loc, Rot4 rot, Map map, Thing thingToIgnore = null, Thing thing = null)
         {
-            var terrain = map.terrainGrid.TerrainAt(loc);
-            var isStone = terrain.categoryType == TerrainDef.TerrainCategoryType.Stone;
-            var allowed = isStone || AllowedTerrainNames.Contains(terrain.defName);
-
-            if (!allowed || terrain.defName == "AncientMegastructure" || IsTerrainBlocked(map, loc))
+            if (!AcceptsTerrain(map.terrainGrid.TerrainAt(loc)) || IsTerrainBlocked(map, loc))
                 return "MustPlaceForStonySoil".Translate();
 
             return true;
